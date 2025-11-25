@@ -1,0 +1,42 @@
+[
+ {
+  "RuleID": "generic-api-key",
+  "Description": "Detected a Generic API Key, potentially exposing access to various services and sensitive operations.",
+  "StartLine": 86,
+  "EndLine": 86,
+  "StartColumn": 27,
+  "EndColumn": 73,
+  "Match": "password: e78099aa-15e9-459c-8055-642c566ec00b\r",
+  "Secret": "e78099aa-15e9-459c-8055-642c566ec00b",
+  "File": "target/surefire-reports/TEST-com.artesanos.artesanos.controller.ProductoControllerTest.xml",
+  "SymlinkFile": "",
+  "Commit": "",
+  "Entropy": 3.617861,
+  "Author": "",
+  "Email": "",
+  "Date": "",
+  "Message": "",
+  "Tags": [],
+  "Fingerprint": "target/surefire-reports/TEST-com.artesanos.artesanos.controller.ProductoControllerTest.xml:generic-api-key:86"
+ },
+ {
+  "RuleID": "generic-api-key",
+  "Description": "Detected a Generic API Key, potentially exposing access to various services and sensitive operations.",
+  "StartLine": 86,
+  "EndLine": 86,
+  "StartColumn": 27,
+  "EndColumn": 73,
+  "Match": "password: 7c228787-568e-4b86-9f21-25c61a5e2afb\r",
+  "Secret": "7c228787-568e-4b86-9f21-25c61a5e2afb",
+  "File": "target/surefire-reports/TEST-com.artesanos.artesanos.controller.ArtesanoControllerTest.xml",
+  "SymlinkFile": "",
+  "Commit": "",
+  "Entropy": 3.6734166,
+  "Author": "",
+  "Email": "",
+  "Date": "",
+  "Message": "",
+  "Tags": [],
+  "Fingerprint": "target/surefire-reports/TEST-com.artesanos.artesanos.controller.ArtesanoControllerTest.xml:generic-api-key:86"
+ }
+]
